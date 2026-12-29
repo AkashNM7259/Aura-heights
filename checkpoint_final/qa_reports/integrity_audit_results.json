@@ -1,0 +1,58 @@
+[
+  {
+    "id": "INT-01",
+    "name": "Negative Amount Rejection (CHECK Constraint)",
+    "expected": "Database strictly rejects negative payment amounts (HTTP 400 CHECK constraint)",
+    "actual": "HTTP 400: {\"code\":\"23514\",\"details\":\"Failing row contains (59c56281-be13-4654-91e9-44",
+    "status": "PASS",
+    "evidence": "Constraint check_payments_amount_paid_positive verified"
+  },
+  {
+    "id": "INT-02",
+    "name": "Foreign Key Integrity (Non-existent Bill)",
+    "expected": "Database rejects payment pointing to non-existent bill (HTTP 409/400 Foreign Key Violation)",
+    "actual": "HTTP 409: {\"code\":\"23503\",\"details\":\"Key (bill_id)=(00000000-0000-0000-0000-000000000",
+    "status": "PASS",
+    "evidence": "Foreign key constraint payments_bill_id_fkey verified"
+  },
+  {
+    "id": "INT-03",
+    "name": "Partial Payment Status & Balance Calculation",
+    "expected": "Bill status transitions to PARTIAL with paid_amount=3000.00",
+    "actual": "Bill status='PARTIAL', paid_amount=3000.0",
+    "status": "PASS",
+    "evidence": "Database trigger calculated status and outstanding balance accurately"
+  },
+  {
+    "id": "INT-04",
+    "name": "Duplicate Payment Prevention (Unique Receipt Number)",
+    "expected": "Database rejects duplicate receipt numbers (HTTP 409 Conflict / 23505)",
+    "actual": "HTTP 409: {\"code\":\"23505\",\"details\":\"Key (receipt_number)=(RCP-INT-DUP-1795526432) al",
+    "status": "PASS",
+    "evidence": "Unique constraint payments_receipt_number_key strictly enforced"
+  },
+  {
+    "id": "INT-05",
+    "name": "Full Settlement & Status Transition to PAID",
+    "expected": "Bill status transitions to PAID with paid_amount=8000.00",
+    "actual": "Bill status='PAID', paid_amount=8000.0",
+    "status": "PASS",
+    "evidence": "Bill fully settled and arrears updated"
+  },
+  {
+    "id": "INT-06",
+    "name": "Monthly Billing RPC Callable & Dynamic Rates",
+    "expected": "RPC function exists and generates bills using rate_per_sqft and utility charge",
+    "actual": "HTTP 200, Output: [{\"generated_count\": 11, \"total_billed\": 259750.0, \"total_arrears_carried\": 1879",
+    "status": "PASS",
+    "evidence": "Stored procedure generate_monthly_maintenance_bills verified callable"
+  },
+  {
+    "id": "INT-07",
+    "name": "Monthly Billing Strict Idempotency (Zero Duplicates on Re-run)",
+    "expected": "Re-running for same month generates exactly 0 bills (generated_count = 0)",
+    "actual": "HTTP 200, generated_count: 0",
+    "status": "PASS",
+    "evidence": "Idempotency check prevents duplicate billing runs for identical billing months"
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "category": "Database",
+    "id": "DB-01",
+    "name": "Resident RLS Bill Isolation",
+    "expected": "Resident can query only Flat A-402 maintenance bills",
+    "actual": "Retrieved 7 bills, all strictly for Flat A-402",
+    "status": "PASS",
+    "evidence": "HTTP 200, Flat IDs verified"
+  },
+  {
+    "category": "Database",
+    "id": "DB-02",
+    "name": "Security Guard Financial Isolation",
+    "expected": "Security Guard cannot view resident payment records",
+    "actual": "Query returned 0 payment records (0 allowed)",
+    "status": "PASS",
+    "evidence": "HTTP 200, RLS payment policy blocks non-admin/non-resident"
+  },
+  {
+    "category": "Database",
+    "id": "DB-03",
+    "name": "Staff Billing Records Isolation",
+    "expected": "Maintenance Staff cannot access resident billing ledger",
+    "actual": "Query returned 0 bill records (0 allowed)",
+    "status": "PASS",
+    "evidence": "HTTP 200, RLS restricts bills to admin & owner flat"
+  },
+  {
+    "category": "Database",
+    "id": "DB-04",
+    "name": "Unauthorized INSERT Permission Check",
+    "expected": "Resident cannot insert administrative records (HTTP 403 / 42501)",
+    "actual": "HTTP 403: {\"code\":\"42501\",\"details\":null,\"hint\":null,\"message\":\"new row vio",
+    "status": "PASS",
+    "evidence": "PostgREST RLS policy blocks_admin_all successfully intercepted insert"
+  },
+  {
+    "category": "Database",
+    "id": "DB-05",
+    "name": "Unauthorized DELETE Permission Check",
+    "expected": "Non-admin cannot delete blocks table records",
+    "actual": "HTTP 200, Affected 0 rows (0 deleted)",
+    "status": "PASS",
+    "evidence": "RLS policy blocks_admin_all protected record from deletion"
+  },
+  {
+    "category": "Database",
+    "id": "DB-06A",
+    "name": "Payment Trigger - Partial Payment & Recalculation",
+    "expected": "Bill paid_amount=2000.00 and status='PARTIAL'",
+    "actual": "Bill status='PARTIAL', paid_amount=2000.0",
+    "status": "PASS",
+    "evidence": "Trigger audit_and_update_bill_on_payment processed transaction TXN-PARTIAL-1795526348"
+  },
+  {
+    "category": "Database",
+    "id": "DB-06B",
+    "name": "Payment Trigger - Full Settlement & Status to PAID",
+    "expected": "Bill paid_amount=6000.00 and status='PAID'",
+    "actual": "Bill status='PAID', paid_amount=6000.0",
+    "status": "PASS",
+    "evidence": "Trigger audit_and_update_bill_on_payment set bill BILL-QA-1795526347 to PAID"
+  },
+  {
+    "category": "Database",
+    "id": "DB-07",
+    "name": "Audit Transactions Logging",
+    "expected": "Payment trigger generates immutable row in audit_transactions",
+    "actual": "Found 2 audit records for PAYMENT_RECORDED (Latest: 7803262f-a813-4f2f-91b0-b509b1b4a1bd)",
+    "status": "PASS",
+    "evidence": "HTTP 200, details: {\"bill_id\": \"20c53bd2-9d90-4d16-a442-9b1d3a0606cf\", \"timestamp\": \"2026-11-24T13:"
+  },
+  {
+    "category": "Database",
+    "id": "DB-08",
+    "name": "Defaulters View & Arrears Aging",
+    "expected": "View aggregates unpaid bills and categorizes severity tiers",
+    "actual": "Retrieved 11 defaulter units across towers (Top debt: Flat A-501 with \u20b921250.0)",
+    "status": "PASS",
+    "evidence": "HTTP 200, Severity: MODERATE_30_PLUS"
+  },
+  {
+    "category": "Database",
+    "id": "DB-09",
+    "name": "Monthly Maintenance Billing Procedure",
+    "expected": "RPC generate_monthly_maintenance_bills runs batch calculation",
+    "actual": "HTTP 200: [{\"generated_count\":0,\"total_billed\":0.00,\"total_arrears_carried\":0.00}]",
+    "status": "PASS",
+    "evidence": "Stored procedure executed with idempotency and arrears carryover"
+  },
+  {
+    "category": "Functional",
+    "id": "FN-01",
+    "name": "Multi-Role Authentication & JWT Token Issuance",
+    "expected": "All 4 roles obtain valid authenticated tokens with correct app_metadata",
+    "actual": "Successfully issued JWTs for Resident, Security, Staff, and Admin",
+    "status": "PASS",
+    "evidence": "Verified against Supabase Auth password grant endpoint"
+  },
+  {
+    "category": "Functional",
+    "id": "FN-02A",
+    "name": "Visitor Gate Check-in by Security",
+    "expected": "Security guard registers visitor and issues digital pass",
+    "actual": "Created pass VIS-QA-1795526364 (ID: 95b1c38a-b2ce-4158-96c8-ef17eb3cc9b3)",
+    "status": "PASS",
+    "evidence": "HTTP 201"
+  },
+  {
+    "category": "Functional",
+    "id": "FN-02B",
+    "name": "Visitor Gate Check-out by Security",
+    "expected": "Security checks out visitor, recording departure timestamp",
+    "actual": "Check-out time recorded: 2026-11-24T18:49:29+00:00",
+    "status": "PASS",
+    "evidence": "HTTP 200"
+  },
+  {
+    "category": "Functional",
+    "id": "FN-03A",
+    "name": "Resident Complaint Submission",
+    "expected": "Resident lodges maintenance ticket for Flat A-402",
+    "actual": "Ticket CMP-QA-1795526370 created (ID: d1e5eb6d-f93d-4ab1-a889-0a1b3bd1aebf)",
+    "status": "PASS",
+    "evidence": "HTTP 201"
+  },
+  {
+    "category": "Functional",
+    "id": "FN-03B",
+    "name": "Maintenance Staff Work Order Status Update",
+    "expected": "Staff updates ticket status to IN_PROGRESS with work notes",
+    "actual": "Ticket status: 'IN_PROGRESS', notes: 'Plumber Ganesh arrived on-site for inspection'",
+    "status": "PASS",
+    "evidence": "HTTP 200"
+  },
+  {
+    "category": "Functional",
+    "id": "FN-03C",
+    "name": "Maintenance Staff Work Order Completion",
+    "expected": "Staff resolves ticket with final resolution remarks",
+    "actual": "Ticket status: 'RESOLVED', resolved notes recorded",
+    "status": "PASS",
+    "evidence": "HTTP 200"
+  },
+  {
+    "category": "Functional",
+    "id": "FN-04",
+    "name": "Resident Amenity Booking Reservation",
+    "expected": "Resident successfully books amenity facility slot",
+    "actual": "Booking BK-QA-1795526371 confirmed: Badminton Court #1",
+    "status": "PASS",
+    "evidence": "HTTP 201"
+  },
+  {
+    "category": "Functional",
+    "id": "FN-05",
+    "name": "Admin Management & Facility Analytics Queries",
+    "expected": "Admin can aggregate society-wide counts across flats, residents, and staff",
+    "actual": "Queries executed successfully (Flats HTTP 200, Residents HTTP 200)",
+    "status": "PASS",
+    "evidence": "PostgREST administrative aggregates responsive"
+  },
+  {
+    "category": "Visual",
+    "id": "VS-01",
+    "name": "Dedicated Role Dashboard Sections in DOM",
+    "expected": "HTML contains all 4 dedicated role view sections",
+    "actual": "Admin: True, Resident: True, Security: True, Maintenance: True",
+    "status": "PASS",
+    "evidence": "DOM views present and toggled via .view-section.active"
+  },
+  {
+    "category": "Visual",
+    "id": "VS-02",
+    "name": "Role Portal KPI Card & Grid CSS Rules",
+    "expected": "css/aurora-glass.css defines .kpi-grid, .kpi-card, .kpi-value with glassmorphism",
+    "actual": "kpi-grid: True, kpi-card: True, header: True, value: True",
+    "status": "PASS",
+    "evidence": "Liquid glass cards with backdrop-filter, border-radius, and auto-fit columns verified"
+  },
+  {
+    "category": "Visual",
+    "id": "VS-03",
+    "name": "Responsive Scalability for Mobile & Tablet",
+    "expected": "css/responsive.css scales .kpi-grid and .metric-card across viewports",
+    "actual": "Responsive CSS includes .kpi-grid breakpoint rules: True",
+    "status": "PASS",
+    "evidence": "@media (max-width: 768px) and (max-width: 480px) scaling enabled"
+  },
+  {
+    "category": "Visual",
+    "id": "VS-04",
+    "name": "Table Formatting & Non-Wrapping Column Rules",
+    "expected": "Tables styled with padded cells, borders, and no-wrap utilities",
+    "actual": "aurora-table: True, data-table: True, nowrap: True",
+    "status": "PASS",
+    "evidence": "Eliminates vertical splitting on phone numbers, dates, and pass IDs"
+  },
+  {
+    "category": "Visual",
+    "id": "VS-05",
+    "name": "Dynamic Role-Aware Topbar Action Button",
+    "expected": "js/app.js routes topbar action button dynamically based on active role",
+    "actual": "handleTopbarAction controller implemented: True",
+    "status": "PASS",
+    "evidence": "Admin: Record Payment | Resident: Lodge Ticket | Security: Check-in Visitor | Staff: Work Order"
+  },
+  {
+    "category": "Visual",
+    "id": "VS-06",
+    "name": "Role Selector Casing & Dropdown Text Legibility",
+    "expected": "Consistent lowercase values in select options and JS assignment",
+    "actual": "HTML options: True, JS sync: True",
+    "status": "PASS",
+    "evidence": "Dropdown displays active role label clearly without clipping or blank values"
+  }
+]

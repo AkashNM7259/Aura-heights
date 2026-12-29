@@ -1,0 +1,2452 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Heights | Smart Residential Society & Facility Management</title>
+  <!-- Google Fonts: Plus Jakarta Sans (Primary UI) & Inter (Financial & Data Tables) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/aurora-glass.css?v=20261124">
+  <link rel="stylesheet" href="css/responsive.css?v=20261124">
+  <link rel="stylesheet" href="css/landing-page.css?v=20261124">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%236366F1'><rect width='7' height='9' x='3' y='3' rx='1'/><rect width='7' height='5' x='14' y='3' rx='1'/><rect width='7' height='9' x='14' y='12' rx='1'/><rect width='7' height='5' x='3' y='16' rx='1'/></svg>">
+</head>
+
+<body>
+
+  <!-- Ambient Aurora Dynamic Mesh Background -->
+  <div class="aurora-background"></div>
+
+  <!-- Mobile Sidebar Backdrop -->
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <!-- ====================================================================
+       LANDING PAGE (PASTEL GLASSMORPHISM)
+       ==================================================================== -->
+  <div class="landing-page-wrapper" id="landingPageView">
+
+    <!-- 1. Navigation Bar -->
+    <header class="landing-nav" id="landingNav">
+      <div class="landing-nav-container">
+        <a href="#hero" class="landing-brand">
+          <div class="landing-brand-text">
+            <span class="landing-brand-title">Aura Heights</span>
+            <span class="landing-brand-sub">Smart Society & Facility</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <ul class="landing-nav-links" id="landingNavLinks">
+          <li><a href="#hero" class="landing-nav-link">Home</a></li>
+          <li><a href="#features" class="landing-nav-link">Features</a></li>
+          <li><a href="#capabilities" class="landing-nav-link">Capabilities</a></li>
+          <li><a href="#how-it-works" class="landing-nav-link">How It Works</a></li>
+          <li><a href="#about" class="landing-nav-link">About</a></li>
+          <li><a href="#contact" class="landing-nav-link">Contact</a></li>
+        </ul>
+
+        <!-- Action Buttons -->
+        <div class="landing-nav-actions">
+          <button type="button" class="btn-nav-dashboard" id="btnLandingEnterDashboard">
+            <span>Enter Dashboard</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+          <button type="button" class="landing-mobile-menu-btn" id="landingMobileToggle" aria-label="Toggle Navigation">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section class="landing-hero" id="hero">
+      <div class="landing-hero-overlay"></div>
+
+      <!-- Smooth Pastel Ambient Shapes -->
+      <div class="hero-abstract-orb orb-1"></div>
+      <div class="hero-abstract-orb orb-2"></div>
+      <div class="hero-abstract-orb orb-3"></div>
+
+      <div class="landing-hero-content">
+        <h1 class="landing-hero-title">
+          Smarter Living.<br>
+          <span class="gradient-text">Seamless Communities.</span>
+        </h1>
+
+        <p class="landing-hero-subtitle">
+          One intelligent platform to simplify residential living, manage society operations, and connect every member
+          of your community.
+        </p>
+
+        <div class="landing-hero-cta">
+          <a href="#features" class="btn-hero-secondary">
+            <span>Explore Features</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </a>
+          <button type="button" class="btn-hero-primary" id="btnLandingGetStarted">
+            <span>Get Started</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Metric Strip -->
+        <div class="hero-metrics-strip">
+          <div class="metric-pill">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4F46E5" stroke-width="2">
+              <path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11" />
+            </svg>
+            <span><strong>4</strong> Resident Towers</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-pill">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2">
+              <rect x="3" y="3" width="7" height="9" rx="1" />
+              <rect x="14" y="3" width="7" height="5" rx="1" />
+              <rect x="14" y="12" width="7" height="9" rx="1" />
+              <rect x="3" y="16" width="7" height="5" rx="1" />
+            </svg>
+            <span><strong>128</strong> Modern Flats</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-pill">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12 6 12 12 16 14" />
+            </svg>
+            <span><strong>99.8%</strong> Fee Recovery</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-pill">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+            <span><strong>24/7</strong> Smart Gate Pass</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Features Section -->
+    <section class="landing-section" id="features">
+      <div class="landing-section-header">
+        <span class="landing-section-tag">Features Overview</span>
+        <h2 class="landing-section-title">Everything Your Residential Society Needs to Excel</h2>
+        <p class="landing-section-desc">Unified resident services, automated billing runs, and multi-tier gate
+          management engineered for reliability.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1: Billing -->
+        <div class="feature-glass-card">
+          <div class="feature-icon-box icon-blue">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+              <polyline points="10 9 9 9 8 9"></polyline>
+            </svg>
+          </div>
+          <h3 class="feature-card-title">Automated Monthly Billing</h3>
+          <p class="feature-card-text">Generate society assessments based on flat square footage and sinking funds.
+            Arrears roll forward automatically with zero manual accounting errors.</p>
+          <span class="feature-card-tag">Automated SP & Triggers</span>
+        </div>
+
+        <!-- Feature 2: Payments -->
+        <div class="feature-glass-card">
+          <div class="feature-icon-box icon-emerald">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+              <line x1="1" y1="10" x2="23" y2="10"></line>
+            </svg>
+          </div>
+          <h3 class="feature-card-title">Instant Payment Receipts</h3>
+          <p class="feature-card-text">Record payments via UPI, NEFT, or cards. Automatic triggers update bill status,
+            compute remaining balance, and generate official society receipts.</p>
+          <span class="feature-card-tag">Real-Time Reconciliation</span>
+        </div>
+
+        <!-- Feature 3: Residents & Flats -->
+        <div class="feature-glass-card">
+          <div class="feature-icon-box icon-purple">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+          </div>
+          <h3 class="feature-card-title">Resident & Tenant Registry</h3>
+          <p class="feature-card-text">Complete ledger of owner-occupied and tenant units. Track KYC verification,
+            family members, parking allocations, and emergency contact details.</p>
+          <span class="feature-card-tag">Granular Directory</span>
+        </div>
+
+        <!-- Feature 4: Gate & Security -->
+        <div class="feature-glass-card">
+          <div class="feature-icon-box icon-amber">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <h3 class="feature-card-title">Digital Visitor Passes</h3>
+          <p class="feature-card-text">Issue instant digital passes for guests, cabs, couriers, and delivery personnel.
+            Log vehicle numbers and check-in/out timestamps with guard accountability.</p>
+          <span class="feature-card-tag">24/7 Security Desk</span>
+        </div>
+
+        <!-- Feature 5: Amenities -->
+        <div class="feature-glass-card">
+          <div class="feature-icon-box icon-rose">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+          </div>
+          <h3 class="feature-card-title">Amenity Booking System</h3>
+          <p class="feature-card-text">Reserve the Clubhouse Banquet, Tennis Court, or Fitness Studio. Automated
+            conflict checking guarantees no double-booking overlaps.</p>
+          <span class="feature-card-tag">Conflict Prevention</span>
+        </div>
+
+        <!-- Feature 6: Helpdesk -->
+        <div class="feature-glass-card">
+          <div class="feature-icon-box icon-indigo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+          </div>
+          <h3 class="feature-card-title">Maintenance Ticketing</h3>
+          <p class="feature-card-text">Residents lodge plumbing, electrical, and elevator complaints in seconds. Assign
+            shifts to maintenance staff and track SLA resolution times.</p>
+          <span class="feature-card-tag">Fast Resolution SLA</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Society Capabilities Section -->
+    <section class="landing-section" id="capabilities">
+      <div class="capabilities-container">
+        <div class="capabilities-glass-box">
+          <span class="landing-section-tag">Management Capabilities</span>
+          <h2 class="landing-section-title" style="margin-top: 10px;">Built on Uncompromising Database Integrity</h2>
+          <p class="landing-section-desc">Powered by PostgreSQL & Supabase Cloud with transactional guarantees,
+            automated audit trails, and instant state reactivity.</p>
+
+          <ul class="capability-list">
+            <li class="capability-item">
+              <span class="capability-check">✓</span>
+              <div class="capability-text">
+                <strong>ACID-Compliant Transactions</strong>
+                <span>Every payment updates the maintenance bill, records an immutable audit row, and recalculates flat
+                  arrears synchronously.</span>
+              </div>
+            </li>
+            <li class="capability-item">
+              <span class="capability-check">✓</span>
+              <div class="capability-text">
+                <strong>Live Cloud Synchronization</strong>
+                <span>Changes made anywhere immediately sync across resident portals, security desk devices, and manager
+                  dashboards.</span>
+              </div>
+            </li>
+            <li class="capability-item">
+              <span class="capability-check">✓</span>
+              <div class="capability-text">
+                <strong>Defaulter Aging Analytics</strong>
+                <span>Automatic classification into Overdue, Partial, and Paid states with printable collection
+                  reports.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="stats-grid-2x2">
+          <div class="stat-box">
+            <div class="stat-value">100%</div>
+            <div class="stat-label">Audit Logging</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-value">0ms</div>
+            <div class="stat-label">Sync Latency</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-value">32</div>
+            <div class="stat-label">Floors Managed</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-value">4</div>
+            <div class="stat-label">Society Roles</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. How It Works Section -->
+    <section class="landing-section" id="how-it-works">
+      <div class="landing-section-header">
+        <span class="landing-section-tag">How It Works</span>
+        <h2 class="landing-section-title">Three Steps to Modern Community Governance</h2>
+        <p class="landing-section-desc">Streamlined setup designed for committees, managing agents, and resident
+          councils.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">01</div>
+          <h3 class="step-title">Configure Towers & Units</h3>
+          <p class="step-desc">Establish your blocks, configure floor plans, set square footage values, and set standard
+            maintenance assessment rates.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">02</div>
+          <h3 class="step-title">Onboard Residents & Staff</h3>
+          <p class="step-desc">Register owners and tenants, allocate vehicle parking slots, and assign duty shifts to
+            electricians, plumbers, and security guards.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <h3 class="step-title">Automate Daily Operations</h3>
+          <p class="step-desc">Run monthly billing stored procedures with one click, log gate entries digitally, and
+            resolve maintenance tickets with zero friction.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. About the Platform Section -->
+    <section class="landing-section" id="about">
+      <div class="about-glass-card">
+        <div>
+          <span class="landing-section-tag">About Aura Heights</span>
+          <h2 class="about-title">A New Standard for Residential Society Operations</h2>
+          <p class="about-p">
+            Aura Heights was created to replace fragile spreadsheets, outdated paper visitor logs, and manual
+            maintenance collections with a unified, transparent operating system.
+          </p>
+          <p class="about-p">
+            Designed with high-contrast typography, soft pastel aesthetics, and PostgreSQL relational integrity, it
+            offers an effortless experience for residents, managers, and facility staff alike.
+          </p>
+          <div class="about-badges">
+            <span class="tech-badge">⚡ Supabase Cloud</span>
+            <span class="tech-badge">🛡️ Row Level Security</span>
+            <span class="tech-badge">📊 PostgreSQL 15</span>
+            <span class="tech-badge">✨ Glassmorphism Design</span>
+          </div>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:16px;">
+          <div class="stat-box" style="text-align:left; padding:28px;">
+            <div style="font-weight:700; font-size:1.15rem; color:#0F172A; margin-bottom:8px;">Regn. BOM/HSG/2020/0912
+            </div>
+            <div style="color:#64748B; font-size:0.95rem; line-height:1.6;">Official residential management software
+              compliant with Co-operative Housing Society bylaws and audited accounting guidelines.</div>
+          </div>
+          <div class="stat-box" style="text-align:left; padding:28px;">
+            <div style="font-weight:700; font-size:1.15rem; color:#0F172A; margin-bottom:8px;">Zero Data Loss Guarantee
+            </div>
+            <div style="color:#64748B; font-size:0.95rem; line-height:1.6;">Every bill, payment, and visitor check-in is
+              mirrored locally and backed up continuously in cloud storage.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact Section -->
+    <section class="landing-section" id="contact">
+      <div class="landing-section-header">
+        <span class="landing-section-tag">Get in Touch</span>
+        <h2 class="landing-section-title">Connect with Society Administration</h2>
+        <p class="landing-section-desc">Have questions about maintenance, parking slots, or community bylaws? Send us an
+          inquiry.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div class="contact-item-text">
+              <h4>Society Office</h4>
+              <p>Clubhouse Ground Floor, Plot 42, Sector 18, Aurora Enclave, Pune - 411057</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                </path>
+              </svg>
+            </div>
+            <div class="contact-item-text">
+              <h4>Phone Support</h4>
+              <p>+91 98201 45892 (Manager)<br>+91 98201 45899 (Emergency Gate)</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <div class="contact-item-text">
+              <h4>Email Administration</h4>
+              <p>admin@auraheights.org<br>helpdesk@auraheights.org</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <form id="landingContactForm"
+            onsubmit="event.preventDefault(); alert('Thank you! Your message has been sent to the society administrative team.'); this.reset();">
+            <div class="contact-form-grid">
+              <div>
+                <label class="contact-label" for="contactName">Your Name</label>
+                <input type="text" id="contactName" class="contact-input" placeholder="e.g. Rajesh Sharma" required>
+              </div>
+              <div>
+                <label class="contact-label" for="contactEmail">Email Address</label>
+                <input type="email" id="contactEmail" class="contact-input" placeholder="e.g. resident@auraheights.org"
+                  required>
+              </div>
+              <div class="contact-field-full">
+                <label class="contact-label" for="contactFlat">Flat / Society Wing</label>
+                <input type="text" id="contactFlat" class="contact-input" placeholder="e.g. Tower A - Flat 101">
+              </div>
+              <div class="contact-field-full">
+                <label class="contact-label" for="contactMessage">Message or Inquiry</label>
+                <textarea id="contactMessage" class="contact-input" rows="4"
+                  placeholder="How can we assist you with society operations or facilities?" required
+                  style="resize:vertical;"></textarea>
+              </div>
+              <div class="contact-field-full">
+                <button type="submit" class="btn-contact-submit">Send Message to Society Office</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Footer -->
+    <footer class="landing-footer" style="padding: 36px 24px;">
+      <div class="landing-footer-container" style="justify-content: center;">
+        <ul class="footer-nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#capabilities">Capabilities</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#" onclick="event.preventDefault(); App.enterDashboard();">Dashboard</a></li>
+        </ul>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- App Layout -->
+  <div class="app-layout">
+
+    <!-- ====================================================================
+         SIDEBAR NAVIGATION
+         ==================================================================== -->
+    <aside class="app-sidebar" id="appSidebar">
+      <div class="sidebar-brand">
+        <div class="brand-title-group">
+          <h1>Aura Heights</h1>
+          <p>Smart Society & Facility</p>
+        </div>
+      </div>
+
+      <div class="sidebar-nav-section-title">Navigation</div>
+      <nav class="sidebar-nav">
+        <a class="nav-link" id="navReturnToLanding"
+          style="margin-bottom: 8px; background: rgba(99, 102, 241, 0.08); border: 1px solid rgba(99, 102, 241, 0.2); color: #4338CA; font-weight: 600;">
+          <span class="nav-icon" data-icon="home"></span>
+          <span>← Back to Landing Page</span>
+        </a>
+      </nav>
+
+      <!-- ROLE 1: ADMIN NAVIGATION -->
+      <div id="sidebarAdminNav">
+        <div class="sidebar-nav-section-title">Management</div>
+        <nav class="sidebar-nav">
+          <a class="nav-link active" data-nav="/admin/dashboard">
+            <span class="nav-icon" data-icon="dashboard"></span>
+            <span>Admin Overview</span>
+          </a>
+          <a class="nav-link" data-nav="blocks">
+            <span class="nav-icon" data-icon="building"></span>
+            <span>Blocks & Flats</span>
+          </a>
+          <a class="nav-link" data-nav="residents">
+            <span class="nav-icon" data-icon="users"></span>
+            <span>Residents</span>
+          </a>
+          <a class="nav-link" data-nav="vehicles">
+            <span class="nav-icon" data-icon="car"></span>
+            <span>Vehicles & Parking</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-nav-section-title">Financial & Billing</div>
+        <nav class="sidebar-nav">
+          <a class="nav-link" data-nav="billing">
+            <span class="nav-icon" data-icon="receipt"></span>
+            <span>Maintenance Bills</span>
+          </a>
+          <a class="nav-link" data-nav="payments">
+            <span class="nav-icon" data-icon="creditCard"></span>
+            <span>Payments & Receipts</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-nav-section-title">Operations & Security</div>
+        <nav class="sidebar-nav">
+          <a class="nav-link" data-nav="complaints">
+            <span class="nav-icon" data-icon="alertCircle"></span>
+            <span>Complaints</span>
+            <span class="nav-badge danger" id="complaintsSidebarBadge">3</span>
+          </a>
+          <a class="nav-link" data-nav="staff">
+            <span class="nav-icon" data-icon="wrench"></span>
+            <span>Staff & Shifts</span>
+          </a>
+          <a class="nav-link" data-nav="visitors">
+            <span class="nav-icon" data-icon="userCheck"></span>
+            <span>Visitor Logs</span>
+            <span class="nav-badge" id="visitorsSidebarBadge">4</span>
+          </a>
+          <a class="nav-link" data-nav="amenities">
+            <span class="nav-icon" data-icon="calendar"></span>
+            <span>Amenity Bookings</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-nav-section-title">DBMS & Engineering</div>
+        <nav class="sidebar-nav">
+          <a class="nav-link" data-nav="dbms-hub">
+            <span class="nav-icon" data-icon="database"></span>
+            <span>DBMS & Supabase Hub</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- ROLE 2: RESIDENT NAVIGATION -->
+      <div id="sidebarResidentNav" style="display:none;">
+        <div class="sidebar-nav-section-title">Resident Portal</div>
+        <nav class="sidebar-nav">
+          <a class="nav-link active" data-nav="/resident/dashboard">
+            <span class="nav-icon" data-icon="dashboard"></span>
+            <span>Resident Overview</span>
+          </a>
+          <a class="nav-link" data-nav="resident-bills">
+            <span class="nav-icon" data-icon="receipt"></span>
+            <span>My Bills & Dues</span>
+            <span class="nav-badge danger" id="resSidebarDuesBadge" style="background:#FFE4E6; color:#E11D48; display:none;">₹0</span>
+          </a>
+          <a class="nav-link" data-nav="resident-complaints">
+            <span class="nav-icon" data-icon="alertCircle"></span>
+            <span>Lodge / Track Complaint</span>
+          </a>
+          <a class="nav-link" data-nav="resident-visitors">
+            <span class="nav-icon" data-icon="userCheck"></span>
+            <span>Visitor Pre-Approval</span>
+          </a>
+          <a class="nav-link" data-nav="resident-amenities">
+            <span class="nav-icon" data-icon="calendar"></span>
+            <span>My Amenity Bookings</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- ROLE 3: SECURITY GUARD NAVIGATION -->
+      <div id="sidebarSecurityNav" style="display:none;">
+        <div class="sidebar-nav-section-title">Security Gate Desk</div>
+        <nav class="sidebar-nav">
+          <a class="nav-link active" data-nav="/security/dashboard">
+            <span class="nav-icon" data-icon="dashboard"></span>
+            <span>Security Overview</span>
+          </a>
+          <a class="nav-link" data-nav="security-checkin" onclick="App.openLogVisitorModal()">
+            <span class="nav-icon" data-icon="userCheck"></span>
+            <span>+ Visitor Check-in</span>
+          </a>
+          <a class="nav-link" data-nav="security-active">
+            <span class="nav-icon" data-icon="clock"></span>
+            <span>Active Visitors Inside</span>
+            <span class="nav-badge" style="background:#FEF3C7; color:#D97706;" id="secActiveBadge">3</span>
+          </a>
+          <a class="nav-link" data-nav="security-vehicles">
+            <span class="nav-icon" data-icon="car"></span>
+            <span>Vehicle Entry Records</span>
+          </a>
+          <a class="nav-link" data-nav="security-shifts">
+            <span class="nav-icon" data-icon="calendar"></span>
+            <span>Guard Shift Roster</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- ROLE 4: MAINTENANCE STAFF NAVIGATION -->
+      <div id="sidebarStaffNav" style="display:none;">
+        <div class="sidebar-nav-section-title">Facility & Work Orders</div>
+        <nav class="sidebar-nav">
+          <a class="nav-link active" data-nav="/maintenance/dashboard">
+            <span class="nav-icon" data-icon="dashboard"></span>
+            <span>Work Orders Overview</span>
+          </a>
+          <a class="nav-link" data-nav="maintenance-tasks">
+            <span class="nav-icon" data-icon="wrench"></span>
+            <span>Assigned Tasks</span>
+            <span class="nav-badge danger" id="staffTasksBadge">1</span>
+          </a>
+          <a class="nav-link" data-nav="maintenance-history">
+            <span class="nav-icon" data-icon="checkCircle"></span>
+            <span>Completed Work History</span>
+          </a>
+          <a class="nav-link" data-nav="maintenance-shifts">
+            <span class="nav-icon" data-icon="calendar"></span>
+            <span>My Duty Schedule</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="society-pill">
+          <div class="society-avatar">AH</div>
+          <div class="society-info">
+            <h4>Aura Heights CHS</h4>
+            <p>128 Flats • 4 Towers</p>
+          </div>
+          <button class="topbar-btn" style="width:28px; height:28px;" title="Refresh Live Supabase Data"
+            onclick="App.resetDemoData()">
+            <span data-icon="refresh" data-size="14"></span>
+          </button>
+        </div>
+        <div id="sidebarUserRoleInfo" style="margin-top:10px; padding:10px 14px; background:rgba(255,255,255,0.7); border-radius:12px; border:1px solid rgba(226,232,240,0.8); font-size:0.8rem;">
+          <div style="font-weight:700; color:#0F172A;" id="sidebarRoleTitle">Role: Admin / Manager</div>
+          <div style="color:#64748B;" id="sidebarRoleSub">Full Management Access</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         MAIN CONTENT REGION
+         ==================================================================== -->
+    <main class="app-main">
+
+      <!-- Topbar Header -->
+      <header class="app-topbar">
+        <div class="topbar-left">
+          <button class="menu-toggle-btn" id="menuToggleBtn" aria-label="Open Navigation">
+            <span data-icon="menu" data-size="22"></span>
+          </button>
+          <div class="page-breadcrumb">
+            <h2 class="page-title" id="pageTitle">Society Dashboard</h2>
+            <p class="page-subtitle" id="pageSubtitle">Aura Heights Residences - Real-time facility analytics</p>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <!-- Role Perspective Selector -->
+          <div class="role-switch-container" title="Switch active role viewpoint">
+            <label>ROLE:</label>
+            <select class="role-select" id="globalRoleSelect">
+              <option value="admin">Admin / Manager</option>
+              <option value="resident">Resident</option>
+              <option value="security">Security Guard</option>
+              <option value="staff">Maintenance Staff</option>
+            </select>
+          </div>
+
+          <!-- Supabase / Local Status Badge -->
+          <div class="system-status-badge" onclick="App.handleStatusBadgeClick()"
+            title="Click to Sign In for Live Supabase sync or configure credentials">
+            <span class="pulse-dot"></span>
+            <span id="systemStatusText">Local Workspace (Active)</span>
+          </div>
+
+          <!-- Quick Action Button (Role Dynamic) -->
+          <button class="btn btn-primary" id="topbarActionBtn" onclick="App.handleTopbarAction()">
+            <span data-icon="plus" data-size="16"></span>
+            <span id="topbarActionText">Record Payment</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content Container -->
+      <div class="main-content">
+
+        <!-- ================================================================
+             SECTION 1: OVERVIEW (DASHBOARD)
+             ================================================================ -->
+        <section class="view-section active" id="view-overview">
+
+          <!-- Quick Action Bar -->
+          <div class="quick-actions-bar">
+            <div class="quick-action-tile" onclick="App.openRecordPaymentModal()">
+              <div class="icon-tile mint" style="width:40px; height:40px;">
+                <span data-icon="creditCard" data-size="20"></span>
+              </div>
+              <div>
+                <h4>Record Payment</h4>
+                <p>Support partial & full dues</p>
+              </div>
+            </div>
+
+            <div class="quick-action-tile" onclick="App.openGenerateBillsModal()">
+              <div class="icon-tile sky" style="width:40px; height:40px;">
+                <span data-icon="sliders" data-size="20"></span>
+              </div>
+              <div>
+                <h4>Monthly Procedure</h4>
+                <p>Run billing calculation</p>
+              </div>
+            </div>
+
+            <div class="quick-action-tile" onclick="App.openLogVisitorModal()">
+              <div class="icon-tile lavender" style="width:40px; height:40px;">
+                <span data-icon="userCheck" data-size="20"></span>
+              </div>
+              <div>
+                <h4>Check-in Visitor</h4>
+                <p>Gate security pass</p>
+              </div>
+            </div>
+
+            <div class="quick-action-tile" onclick="App.openLodgeComplaintModal()">
+              <div class="icon-tile peach" style="width:40px; height:40px;">
+                <span data-icon="alertCircle" data-size="20"></span>
+              </div>
+              <div>
+                <h4>Lodge Complaint</h4>
+                <p>Service ticket & priority</p>
+              </div>
+            </div>
+
+            <div class="quick-action-tile" onclick="App.openBookAmenityModal()">
+              <div class="icon-tile rose" style="width:40px; height:40px;">
+                <span data-icon="calendar" data-size="20"></span>
+              </div>
+              <div>
+                <h4>Book Amenity</h4>
+                <p>Clubhouse, sports & bbq</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- KPI Metric Grid -->
+          <div class="metrics-grid">
+            <div class="glass-card metric-card">
+              <div class="icon-tile mint">
+                <span data-icon="receipt" data-size="24"></span>
+              </div>
+              <div class="metric-details">
+                <div class="metric-label">Monthly Billed</div>
+                <div class="metric-value" id="kpiTotalBilled">₹0</div>
+                <div class="metric-trend trend-up">
+                  <span data-icon="arrowUpRight" data-size="12"></span> 6-month peak
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card metric-card">
+              <div class="icon-tile sky">
+                <span data-icon="creditCard" data-size="24"></span>
+              </div>
+              <div class="metric-details">
+                <div class="metric-label">Total Collections</div>
+                <div class="metric-value" id="kpiTotalCollected">₹0</div>
+                <div class="metric-trend trend-up">
+                  Rate: <strong id="kpiCollectionRate" style="margin-left:2px;">86%</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card metric-card">
+              <div class="icon-tile rose">
+                <span data-icon="alertCircle" data-size="24"></span>
+              </div>
+              <div class="metric-details">
+                <div class="metric-label">Outstanding Dues</div>
+                <div class="metric-value" id="kpiOutstandingDues" style="color:#E11D48;">₹0</div>
+                <div class="metric-trend trend-danger">
+                  Includes past arrears
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card metric-card">
+              <div class="icon-tile lavender">
+                <span data-icon="building" data-size="24"></span>
+              </div>
+              <div class="metric-details">
+                <div class="metric-label">Occupancy</div>
+                <div class="metric-value" id="kpiOccupiedFlats">0</div>
+                <div class="metric-trend trend-up">
+                  Total: <span id="kpiTotalFlats" style="margin-left:2px;">128</span> flats
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card metric-card">
+              <div class="icon-tile peach">
+                <span data-icon="alertCircle" data-size="24"></span>
+              </div>
+              <div class="metric-details">
+                <div class="metric-label">Open Complaints</div>
+                <div class="metric-value" id="kpiOpenComplaints">0</div>
+                <div class="metric-trend trend-warning">
+                  Active in triage
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card metric-card">
+              <div class="icon-tile sky">
+                <span data-icon="userCheck" data-size="24"></span>
+              </div>
+              <div class="metric-details">
+                <div class="metric-label">On-Premises Visitors</div>
+                <div class="metric-value" id="kpiActiveVisitors">0</div>
+                <div class="metric-trend trend-up">
+                  <span class="pulse-dot" style="margin-right:2px;"></span> Gate verified
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Charts & Analytics Row -->
+          <div class="dashboard-grid-2col">
+            <!-- Aurora Collection Trends Canvas Chart -->
+            <div class="glass-card">
+              <div class="glass-card-header">
+                <div class="card-title-group">
+                  <h3>Collection Trends & Forecast</h3>
+                  <p>Monthly maintenance billed vs collected over past 6 months (INR)</p>
+                </div>
+                <div style="display:flex; align-items:center; gap:12px; font-size:0.75rem;">
+                  <span style="display:flex; align-items:center; gap:4px; color:#0284C7; font-weight:600;">
+                    <span style="width:10px; height:10px; background:#0284C7; border-radius:2px;"></span> Billed
+                  </span>
+                  <span style="display:flex; align-items:center; gap:4px; color:#10B981; font-weight:600;">
+                    <span style="width:10px; height:10px; background:#10B981; border-radius:2px;"></span> Collected
+                  </span>
+                </div>
+              </div>
+              <div style="width:100%; height:260px; position:relative;">
+                <canvas id="collectionTrendsChart" style="width:100%; height:100%;"></canvas>
+              </div>
+            </div>
+
+            <!-- Occupancy Donut Chart -->
+            <div class="glass-card">
+              <div class="glass-card-header">
+                <div class="card-title-group">
+                  <h3>Occupancy Breakdown</h3>
+                  <p>Owner vs Tenant vs Vacant</p>
+                </div>
+              </div>
+              <div
+                style="width:100%; height:260px; position:relative; display:flex; align-items:center; justify-content:center;">
+                <canvas id="occupancyDonutChart" style="width:100%; height:100%;"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <!-- Defaulters & High Priority Complaints Row -->
+          <div class="dashboard-grid-equal">
+            <!-- Defaulters Card (Defaulters_Dashboard_View Preview) -->
+            <div class="glass-card">
+              <div class="glass-card-header">
+                <div class="card-title-group">
+                  <h3>Defaulters Needing Attention</h3>
+                  <p>Overdue maintenance balances above ₹3,000</p>
+                </div>
+                <button class="btn btn-sm btn-glass" onclick="App.navigateTo('dbms-hub')">
+                  Full View
+                </button>
+              </div>
+              <div id="overviewDefaultersList"></div>
+            </div>
+
+            <!-- Urgent Complaints Card -->
+            <div class="glass-card">
+              <div class="glass-card-header">
+                <div class="card-title-group">
+                  <h3>Complaints Requiring Action</h3>
+                  <p>Open & In-Progress resident service requests</p>
+                </div>
+                <button class="btn btn-sm btn-glass" onclick="App.navigateTo('complaints')">
+                  All Tickets
+                </button>
+              </div>
+              <div id="overviewComplaintsList"></div>
+            </div>
+          </div>
+
+          <!-- Recent Activity Feed -->
+          <div class="glass-card" style="margin-top:24px;">
+            <div class="glass-card-header">
+              <div class="card-title-group">
+                <h3>Live Society Activity Feed</h3>
+                <p>Audited database events, payments, check-ins, and ticket updates</p>
+              </div>
+              <span class="status-badge low"><span class="pulse-dot"></span> Live Sync</span>
+            </div>
+            <div id="overviewActivityFeed"></div>
+          </div>
+
+        </section>
+
+
+
+
+
+        <!-- ================================================================
+             SECTION 1B: RESIDENT DASHBOARD (DYNAMICALLY LOADED)
+             ================================================================ -->
+        <section class="view-section" id="view-resident-dashboard">
+          <!-- Resident Banner -->
+          <div class="glass-card" style="margin-bottom:24px; padding:24px 28px; background:linear-gradient(135deg, rgba(238,242,255,0.85) 0%, rgba(243,232,255,0.7) 100%);">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;">
+              <div>
+                <div style="display:flex; align-items:center; gap:8px; margin-bottom:6px; flex-wrap:wrap;">
+                  <span class="status-badge" id="resBannerFlatBadge" style="background:#E0E7FF; color:#4338CA; font-weight:700;">RESIDENT PORTAL</span>
+                  <span class="status-badge low" id="resBannerStatusBadge">Verified</span>
+                  <span class="status-badge low">KYC Verified</span>
+                </div>
+                <h2 id="resBannerName" style="font-size:1.6rem; font-weight:800; color:#0F172A; margin:0 0 4px;">Resident Portal</h2>
+                <p id="resBannerMeta" style="color:#475569; font-size:0.95rem; margin:0;">Loading your flat details...</p>
+              </div>
+              <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                <button class="btn btn-sm btn-glass" onclick="App.openLodgeComplaintModal()">+ Lodge Complaint</button>
+                <button class="btn btn-sm btn-glass" onclick="App.openLogVisitorModal()">+ Pre-Approve Visitor</button>
+                <button class="btn btn-sm btn-glass" onclick="App.openBookAmenityModal()">+ Book Amenity</button>
+                <button class="btn btn-sm btn-primary" id="resPayMaintBtn">Pay Maintenance</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Resident KPI Stat Cards -->
+          <div class="kpi-grid">
+            <div class="kpi-card glass-card">
+              <div class="kpi-card-header">
+                <span class="kpi-label">Outstanding Maintenance Dues</span>
+                <div class="icon-tile rose"><span data-icon="receipt" data-size="18"></span></div>
+              </div>
+              <div class="kpi-value" style="color:#E11D48;" id="resDuesValue">₹0</div>
+              <div class="kpi-subtext" id="resDuesSub" style="color:#E11D48;">Loading dues...</div>
+            </div>
+            <div class="kpi-card glass-card">
+              <div class="kpi-card-header">
+                <span class="kpi-label">Allocated Vehicles</span>
+                <div class="icon-tile sky"><span data-icon="car" data-size="18"></span></div>
+              </div>
+              <div class="kpi-value" id="resVehiclesCount">0 Registered</div>
+              <div class="kpi-subtext" id="resVehiclesSub">Loading vehicles...</div>
+            </div>
+            <div class="kpi-card glass-card">
+              <div class="kpi-card-header">
+                <span class="kpi-label">Active Complaints</span>
+                <div class="icon-tile amber"><span data-icon="alertCircle" data-size="18"></span></div>
+              </div>
+              <div class="kpi-value" id="resComplaintsCount">0 Active</div>
+              <div class="kpi-subtext" id="resComplaintsSub">Loading complaints...</div>
+            </div>
+            <div class="kpi-card glass-card">
+              <div class="kpi-card-header">
+                <span class="kpi-label">Active Gate Passes</span>
+                <div class="icon-tile mint"><span data-icon="userCheck" data-size="18"></span></div>
+              </div>
+              <div class="kpi-value" id="resVisitorsCount">0 Active Guests</div>
+              <div class="kpi-subtext" id="resVisitorsSub">Loading passes...</div>
+            </div>
+          </div>
+
+          <!-- Detailed Sections for Resident -->
+          <div class="dashboard-grid-2col" style="margin-top:24px;">
+            <!-- My Maintenance Bills -->
+            <div class="glass-card">
+              <div class="glass-card-header">
+                <div class="card-title-group">
+                  <h3>My Maintenance Bills & Receipts</h3>
+                  <p id="resBillsSub">Your monthly assessments</p>
+                </div>
+              </div>
+              <div id="resBillsContainer"></div>
+            </div>
+
+            <!-- My Complaints -->
+            <div class="glass-card">
+              <div class="glass-card-header">
+                <div class="card-title-group">
+                  <h3>My Maintenance Tickets</h3>
+                  <p>Service & repair requests</p>
+                </div>
+                <button class="btn btn-sm btn-primary" onclick="App.openLodgeComplaintModal()">+ Lodge Ticket</button>
+              </div>
+              <div id="resComplaintsContainer"></div>
+            </div>
+          </div>
+
+          <div class="dashboard-grid-2col" style="margin-top:24px;">
+            <!-- My Visitors -->
+            <div class="glass-card">
+              <div class="glass-card-header">
+                <div class="card-title-group">
+                  <h3>Visitor Passes & Pre-Approvals</h3>
+                  <p id="resVisitorsSubTitle">Gate entry logs for your flat</p>
+                </div>
+                <button class="btn btn-sm btn-glass" onclick="App.openLogVisitorModal()">+ Pre-Approve</button>
+              </div>
+              <div id="resVisitorsContainer"></div>
+            </div>
+
+            <!-- My Amenity Bookings -->
+            <div class="glass-card">
+              <div class="glass-card-header">
+                <div class="card-title-group">
+                  <h3>My Amenity Bookings</h3>
+                  <p>Upcoming facility reservations</p>
+                </div>
+                <button class="btn btn-sm btn-glass" onclick="App.openBookAmenityModal()">+ Book Slot</button>
+              </div>
+              <div id="resAmenitiesContainer"></div>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ================================================================
+             SECTION 1C: SECURITY GUARD DASHBOARD (GATE 1 DESK)
+             ================================================================ -->
+        <section class="view-section" id="view-security-dashboard">
+          <div class="glass-card" style="margin-bottom:24px; padding:24px 28px; background:linear-gradient(135deg, rgba(254,243,199,0.85) 0%, rgba(254,215,170,0.7) 100%);">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;">
+              <div>
+                <div style="display:flex; align-items:center; gap:8px; margin-bottom:6px;">
+                  <span class="status-badge" style="background:#FDE68A; color:#92400E; font-weight:700;">GATE 1 SECURITY DESK</span>
+                  <span class="status-badge low">Shift Active (06:00 - 18:00)</span>
+                </div>
+                <h2 style="font-size:1.6rem; font-weight:800; color:#0F172A; margin:0 0 4px;">Guard Bahadur Thapa (Chief Security)</h2>
+                <p style="color:#475569; font-size:0.95rem; margin:0;">Main Society Entrance & RFID Vehicle Barrier Control</p>
+              </div>
+              <div style="display:flex; gap:10px;">
+                <button class="btn btn-primary" onclick="App.openLogVisitorModal()">
+                  <span data-icon="userCheck" data-size="16"></span>
+                  <span>+ Check-in Visitor</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Security KPI Stats -->
+          <div class="kpi-grid">
+            <div class="kpi-card glass-card">
+              <div class="kpi-card-header">
+                <span class="kpi-label">Today's Visitors</span>
+                <div class="icon-tile sky"><span data-icon="userCheck" data-size="18"></span></div>
+              </div>
+              <div class="kpi-value" id="secTodayCount">6 Passes</div>
+              <div class="kpi-subtext">Issued since 06:00 AM</div>
+            </div>
+            <div class="kpi-card glass-card">
+              <div class="kpi-card-header">
+                <span class="kpi-label">Active Inside Society</span>
+                <div class="icon-tile amber"><span data-icon="alertCircle" data-size="18"></span></div>
+              </div>
+              <div class="kpi-value" id="secActiveCount" style="color:#D97706;">3 Inside</div>
+              <div class="kpi-subtext">Pending gate checkout</div>
+            </div>
+            <div class="kpi-card glass-card">
+              <div class="kpi-card-header">
+                <span class="kpi-label">Checked Out Today</span>
+                <div class="icon-tile mint"><span data-icon="checkCircle" data-size="18"></span></div>
+              </div>
+              <div class="kpi-value" id="secCheckoutCount">2 Exited</div>
+              <div class="kpi-subtext">Average stay: 42 mins</div>
+            </div>
+            <div class="kpi-card glass-card">
+              <div class="kpi-card-header">
+                <span class="kpi-label">Denied / Flagged</span>
+                <div class="icon-tile rose"><span data-icon="xCircle" data-size="18"></span></div>
+              </div>
+              <div class="kpi-value" style="color:#E11D48;">1 Denied</div>
+              <div class="kpi-subtext">VIS-2026-906 Solicitation</div>
+            </div>
+          </div>
+
+          <!-- Active Visitors Currently Inside -->
+          <div class="glass-card" style="margin-top:24px;">
+            <div class="glass-card-header">
+              <div class="card-title-group">
+                <h3>Active Visitors Currently Inside Society</h3>
+                <p>One-click gate departure checkout</p>
+              </div>
+              <button class="btn btn-sm btn-primary" onclick="App.openLogVisitorModal()">+ New Visitor Entry</button>
+            </div>
+            <div id="secActiveVisitorsTable"></div>
+          </div>
+
+          <!-- Complete Gate Register -->
+          <div class="glass-card" style="margin-top:24px;">
+            <div class="glass-card-header">
+              <div class="card-title-group">
+                <h3>Today's Gate Pass History</h3>
+                <p>All approved, completed, and checked-out entries</p>
+              </div>
+            </div>
+            <div id="secAllVisitorsTable"></div>
+          </div>
+
+          <!-- Vehicle Entry Records & Gate Passes -->
+          <div class="glass-card" style="margin-top:24px;" id="secVehiclesSection">
+            <div class="glass-card-header">
+              <div class="card-title-group">
+                <h3>Vehicle Entry Records & RFID Permits</h3>
+                <p>Resident vehicles and registered visitor entry passes</p>
+              </div>
+            </div>
+            <div id="secVehiclesTable"></div>
+          </div>
+
+          <!-- Security Shift Information -->
+          <div class="glass-card" style="margin-top:24px;" id="secShiftsSection">
+            <div class="glass-card-header">
+              <div class="card-title-group">
+                <h3>Security Shift Information & Gate Duty Roster</h3>
+                <p>Gate 1 & Gate 2 guard duty schedules</p>
+              </div>
+            </div>
+            <div id="secShiftsTable"></div>
+          </div>
+        </section>
+
+
+        <!-- ================================================================
+             SECTION 1D: MAINTENANCE STAFF DASHBOARD (WORK ORDERS)
+             ================================================================ -->
+        <section class="view-section" id="view-maintenance-dashboard">
+          <div class="glass-card" style="margin-bottom:24px; padding:24px 28px; background:linear-gradient(135deg, rgba(243,232,255,0.85) 0%, rgba(224,242,254,0.7) 100%);">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;">
+              <div>
+                <div style="display:flex; align-items:center; gap:8px; margin-bottom:6px;">
+                  <span class="status-badge" style="background:#E9D5FF; color:#6B21A8; font-weight:700;">FACILITY & MAINTENANCE DESK</span>
+                  <span class="status-badge low">Shift: General (09:00 - 18:00)</span>
+                </div>
+                <h2 style="font-size:1.6rem; font-weight:800; color:#0F172A; margin:0 0 4px;">Ganesh Shinde & Maintenance Team</h2>
+                <p style="color:#475569; font-size:0.95rem; margin:0;">Plumbing, Electrical, Elevator & Housekeeping Work Orders</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Staff KPI Stats -->
+          <div class="kpi-grid">
+            <div class="kpi-card glass-card">
+              <div class="kpi-card-header">
+                <span class="kpi-label">Assigned Work Orders</span>
+                <div class="icon-tile sky"><span data-icon="wrench" data-size="18"></span></div>
+              </div>
+              <div class="kpi-value" id="staffAssignedCount">2 Tasks</div>
+              <div class="kpi-subtext">Plumbing & Electrical Queue</div>
+            </div>
+            <div class="kpi-card glass-card">
+              <div class="kpi-card-header">
+                <span class="kpi-label">In-Progress Tasks</span>
+                <div class="icon-tile amber"><span data-icon="clock" data-size="18"></span></div>
+              </div>
+              <div class="kpi-value" id="staffInProgressCount" style="color:#D97706;">1 Active</div>
+              <div class="kpi-subtext">CMP-2026-101 Flat A-402</div>
+            </div>
+            <div class="kpi-card glass-card">
+              <div class="kpi-card-header">
+                <span class="kpi-label">High Priority / Urgent</span>
+                <div class="icon-tile rose"><span data-icon="alertCircle" data-size="18"></span></div>
+              </div>
+              <div class="kpi-value" style="color:#E11D48;" id="staffHighCount">1 Urgent</div>
+              <div class="kpi-subtext">SLA: Under 2 Hours</div>
+            </div>
+            <div class="kpi-card glass-card">
+              <div class="kpi-card-header">
+                <span class="kpi-label">Completed Tasks</span>
+                <div class="icon-tile mint"><span data-icon="checkCircle" data-size="18"></span></div>
+              </div>
+              <div class="kpi-value" id="staffResolvedCount">2 Resolved</div>
+              <div class="kpi-subtext">Verified by residents</div>
+            </div>
+          </div>
+
+          <!-- Assigned Tasks List -->
+          <div class="glass-card" style="margin-top:24px;">
+            <div class="glass-card-header">
+              <div class="card-title-group">
+                <h3>Assigned Work Orders Queue</h3>
+                <p>Update status, inspect flat details, and enter resolution notes</p>
+              </div>
+            </div>
+            <div id="staffAssignedTasksTable"></div>
+          </div>
+
+          <!-- Completed Work History -->
+          <div class="glass-card" style="margin-top:24px;" id="staffHistorySection">
+            <div class="glass-card-header">
+              <div class="card-title-group">
+                <h3>Completed Work History & Resolutions</h3>
+                <p>Resolved and verified service requests across the society</p>
+              </div>
+            </div>
+            <div id="staffHistoryTable"></div>
+          </div>
+
+          <!-- Shift & Schedule Info -->
+          <div class="glass-card" style="margin-top:24px;">
+            <div class="glass-card-header">
+              <div class="card-title-group">
+                <h3>Staff Roster & Duty Shifts</h3>
+                <p>Active shifts for today across all maintenance personnel</p>
+              </div>
+            </div>
+            <div id="staffDutyRosterTable"></div>
+          </div>
+        </section>
+
+
+        <!-- ================================================================
+             SECTION 2: BLOCKS AND FLATS
+             ================================================================ -->
+        <section class="view-section" id="view-blocks">
+          <div class="section-header-bar">
+            <div class="section-headline">
+              <h2>Blocks & Flats Register</h2>
+              <p>Manage society towers, flats, floor plans, square footage and occupancy status</p>
+            </div>
+          </div>
+
+          <!-- Blocks Summary Cards -->
+          <div
+            style="display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:18px; margin-bottom:24px;"
+            id="blocksSummaryContainer">
+          </div>
+
+          <!-- Flats Data Table -->
+          <div class="glass-card table-card">
+            <div class="table-toolbar">
+              <div class="table-search-box">
+                <span data-icon="search" data-size="16"></span>
+                <input type="text" placeholder="Search flat number, resident, BHK..."
+                  oninput="App.handleSearch('flats', this.value)">
+              </div>
+              <div class="table-filter-group">
+                <select class="filter-select" id="flatsBlockFilter" onchange="App.handleFilter('flats_block', this.value)">
+                  <option value="ALL">All Blocks</option>
+                </select>
+                <select class="filter-select" onchange="App.handleFilter('flats_status', this.value)">
+                  <option value="ALL">All Occupancy</option>
+                  <option value="OWNER_OCCUPIED">Owner Occupied</option>
+                  <option value="TENANT_OCCUPIED">Tenant Occupied</option>
+                  <option value="VACANT">Vacant</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="aurora-table">
+                <thead>
+                  <tr>
+                    <th>Flat No</th>
+                    <th>Tower / Block</th>
+                    <th>Floor</th>
+                    <th>Area & Layout</th>
+                    <th>Occupancy</th>
+                    <th>Resident Details</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="flatsTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ================================================================
+             SECTION 3: RESIDENTS
+             ================================================================ -->
+        <section class="view-section" id="view-residents">
+          <div class="section-header-bar">
+            <div class="section-headline">
+              <h2>Resident Directory</h2>
+              <p>Registered owners, tenants, contact directories and flat associations</p>
+            </div>
+            <div class="section-actions">
+              <button class="btn btn-primary" onclick="App.openAddResidentModal()">
+                <span data-icon="plus" data-size="16"></span>
+                <span>Add Resident</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="glass-card table-card">
+            <div class="table-toolbar">
+              <div class="table-search-box">
+                <span data-icon="search" data-size="16"></span>
+                <input type="text" placeholder="Search by resident name, email, phone..."
+                  oninput="App.handleSearch('residents', this.value)">
+              </div>
+              <div class="table-filter-group">
+                <select class="filter-select" onchange="App.handleFilter('residents_type', this.value)">
+                  <option value="ALL">All Resident Types</option>
+                  <option value="OWNER">Owners</option>
+                  <option value="TENANT">Tenants</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="aurora-table">
+                <thead>
+                  <tr>
+                    <th>Resident Profile</th>
+                    <th>Assigned Flat</th>
+                    <th>Tenure Type</th>
+                    <th>Contact Info</th>
+                    <th>Vehicles</th>
+                    <th>Verification</th>
+                  </tr>
+                </thead>
+                <tbody id="residentsTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ================================================================
+             SECTION 4: VEHICLES & PARKING
+             ================================================================ -->
+        <section class="view-section" id="view-vehicles">
+          <div class="section-header-bar">
+            <div class="section-headline">
+              <h2>Vehicles & Parking Slots</h2>
+              <p>Resident vehicles register, allocated basement/EV spots, and RFID FastTag permits</p>
+            </div>
+            <div class="section-actions">
+              <button class="btn btn-primary" onclick="App.openAddVehicleModal()">
+                <span data-icon="plus" data-size="16"></span>
+                <span>Register Vehicle</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="glass-card table-card">
+            <div class="table-toolbar">
+              <div class="table-search-box">
+                <span data-icon="search" data-size="16"></span>
+                <input type="text" placeholder="Search registration no, slot, owner..."
+                  oninput="App.handleSearch('vehicles', this.value)">
+              </div>
+              <div class="table-filter-group">
+                <select class="filter-select" onchange="App.handleFilter('vehicles_type', this.value)">
+                  <option value="ALL">All Vehicle Types</option>
+                  <option value="4-Wheeler Car">4-Wheeler Cars</option>
+                  <option value="EV Car">Electric Vehicles (EV)</option>
+                  <option value="2-Wheeler Bike">2-Wheeler Bikes</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="aurora-table">
+                <thead>
+                  <tr>
+                    <th>Reg Number</th>
+                    <th>Vehicle Type</th>
+                    <th>Make & Model</th>
+                    <th>Allocated Slot</th>
+                    <th>Resident & Flat</th>
+                    <th>RFID FastTag</th>
+                    <th>Permit Status</th>
+                  </tr>
+                </thead>
+                <tbody id="vehiclesTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ================================================================
+             SECTION 5: MAINTENANCE BILLING
+             ================================================================ -->
+        <section class="view-section" id="view-billing">
+          <div class="section-header-bar">
+            <div class="section-headline">
+              <h2>Maintenance Billing</h2>
+              <p>Monthly recurring bills, dues calculation, dynamic square footage rates & past arrears</p>
+            </div>
+            <div class="section-actions">
+              <button class="btn btn-sky" onclick="App.openGenerateBillsModal()">
+                <span data-icon="sliders" data-size="16"></span>
+                <span>Run Monthly Stored Procedure</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="glass-card table-card">
+            <div class="table-toolbar">
+              <div class="table-search-box">
+                <span data-icon="search" data-size="16"></span>
+                <input type="text" placeholder="Search bill ID, flat, resident..."
+                  oninput="App.handleSearch('billing', this.value)">
+              </div>
+              <div class="table-filter-group">
+                <select class="filter-select" onchange="App.handleFilter('billing_status', this.value)">
+                  <option value="ALL">All Bill Statuses</option>
+                  <option value="UNPAID">Unpaid</option>
+                  <option value="PARTIAL">Partially Paid</option>
+                  <option value="OVERDUE">Overdue</option>
+                  <option value="PAID">Paid / Settled</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="aurora-table">
+                <thead>
+                  <tr>
+                    <th>Bill Number</th>
+                    <th>Flat & Resident</th>
+                    <th>Billing Month</th>
+                    <th>Base (Sq.Ft)</th>
+                    <th>Arrears Carried</th>
+                    <th>Total Bill</th>
+                    <th>Pending Balance</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="billingTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ================================================================
+             SECTION 6: PAYMENTS & RECEIPTS
+             ================================================================ -->
+        <section class="view-section" id="view-payments">
+          <div class="section-header-bar">
+            <div class="section-headline">
+              <h2>Payments & Receipts</h2>
+              <p>Audited payment transactions, bank/UPI reference logs and printable official receipts</p>
+            </div>
+            <div class="section-actions">
+              <button class="btn btn-primary" onclick="App.openRecordPaymentModal()">
+                <span data-icon="plus" data-size="16"></span>
+                <span>Record New Payment</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="glass-card table-card">
+            <div class="table-toolbar">
+              <div class="table-search-box">
+                <span data-icon="search" data-size="16"></span>
+                <input type="text" placeholder="Search receipt no, flat, txn ref..."
+                  oninput="App.handleSearch('payments', this.value)">
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="aurora-table">
+                <thead>
+                  <tr>
+                    <th>Receipt Number</th>
+                    <th>Flat & Resident</th>
+                    <th>Amount Paid</th>
+                    <th>Payment Method</th>
+                    <th>Transaction Reference</th>
+                    <th>Payment Date & Time</th>
+                    <th>Receipt</th>
+                  </tr>
+                </thead>
+                <tbody id="paymentsTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ================================================================
+             SECTION 7: COMPLAINTS SERVICE DESK
+             ================================================================ -->
+        <section class="view-section" id="view-complaints">
+          <div class="section-header-bar">
+            <div class="section-headline">
+              <h2>Complaints Service Desk</h2>
+              <p>Lodge, triage, assign and track resident maintenance requests and facility tickets</p>
+            </div>
+            <div class="section-actions">
+              <button class="btn btn-primary" onclick="App.openLodgeComplaintModal()">
+                <span data-icon="plus" data-size="16"></span>
+                <span>Lodge Service Ticket</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="glass-card table-card">
+            <div class="table-toolbar">
+              <div class="table-search-box">
+                <span data-icon="search" data-size="16"></span>
+                <input type="text" placeholder="Search ticket no, category, flat..."
+                  oninput="App.handleSearch('complaints', this.value)">
+              </div>
+              <div class="table-filter-group">
+                <select class="filter-select" onchange="App.handleFilter('complaints_priority', this.value)">
+                  <option value="ALL">All Priorities</option>
+                  <option value="EMERGENCY">Emergency</option>
+                  <option value="HIGH">High</option>
+                  <option value="MEDIUM">Medium</option>
+                  <option value="LOW">Low</option>
+                </select>
+                <select class="filter-select" onchange="App.handleFilter('complaints_status', this.value)">
+                  <option value="ALL">All Statuses</option>
+                  <option value="OPEN">Open</option>
+                  <option value="IN_PROGRESS">In Progress</option>
+                  <option value="RESOLVED">Resolved</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="aurora-table">
+                <thead>
+                  <tr>
+                    <th>Ticket ID</th>
+                    <th>Category</th>
+                    <th>Description</th>
+                    <th>Flat No</th>
+                    <th>Priority</th>
+                    <th>Status</th>
+                    <th>Assigned Staff</th>
+                    <th>Manage</th>
+                  </tr>
+                </thead>
+                <tbody id="complaintsTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ================================================================
+             SECTION 8: MAINTENANCE STAFF & SHIFTS
+             ================================================================ -->
+        <section class="view-section" id="view-staff">
+          <div class="section-header-bar">
+            <div class="section-headline">
+              <h2>Maintenance Staff & Shifts</h2>
+              <p>On-site technicians, trade specialists, shift timings and duty assignments</p>
+            </div>
+          </div>
+
+          <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:20px;"
+            id="staffGridContainer">
+          </div>
+        </section>
+
+
+        <!-- ================================================================
+             SECTION 9: VISITOR LOGS
+             ================================================================ -->
+        <section class="view-section" id="view-visitors">
+          <div class="section-header-bar">
+            <div class="section-headline">
+              <h2>Visitor Gate Logs & Security</h2>
+              <p>Real-time security gate pass tracking, delivery partner verification & check-out logs</p>
+            </div>
+            <div class="section-actions">
+              <button class="btn btn-primary" onclick="App.openLogVisitorModal()">
+                <span data-icon="plus" data-size="16"></span>
+                <span>Check-in Visitor</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="glass-card table-card">
+            <div class="table-toolbar">
+              <div class="table-search-box">
+                <span data-icon="search" data-size="16"></span>
+                <input type="text" placeholder="Search visitor name, phone, flat..."
+                  oninput="App.handleSearch('visitors', this.value)">
+              </div>
+              <div class="table-filter-group">
+                <select class="filter-select" onchange="App.handleFilter('visitors_status', this.value)">
+                  <option value="ALL">All Visitors</option>
+                  <option value="APPROVED">On Premises / Approved</option>
+                  <option value="CHECKED_OUT">Checked Out</option>
+                  <option value="DENIED">Denied</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="aurora-table">
+                <thead>
+                  <tr>
+                    <th>Pass ID</th>
+                    <th>Visitor Name</th>
+                    <th>Purpose</th>
+                    <th>Visiting Flat</th>
+                    <th>Vehicle No</th>
+                    <th>Check In / Out</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="visitorsTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ================================================================
+             SECTION 10: AMENITY BOOKINGS
+             ================================================================ -->
+        <section class="view-section" id="view-amenities">
+          <div class="section-header-bar">
+            <div class="section-headline">
+              <h2>Community Amenities & Bookings</h2>
+              <p>Reserve clubhouse, sports courts, banquet hall and recreational facilities without slot collisions</p>
+            </div>
+            <div class="section-actions">
+              <button class="btn btn-primary" onclick="App.openBookAmenityModal()">
+                <span data-icon="plus" data-size="16"></span>
+                <span>Book Facility</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Catalog Cards -->
+          <div class="amenities-cards-grid" id="amenitiesCatalogCards" style="margin-bottom:32px;"></div>
+
+          <!-- Bookings Table -->
+          <div class="glass-card table-card">
+            <div class="table-toolbar">
+              <h3 style="font-size:1.05rem; font-weight:600; letter-spacing:-0.015em;">Resident Reservation Ledger</h3>
+            </div>
+
+            <div class="table-responsive">
+              <table class="aurora-table">
+                <thead>
+                  <tr>
+                    <th>Booking Code</th>
+                    <th>Amenity Name</th>
+                    <th>Resident & Flat</th>
+                    <th>Date</th>
+                    <th>Reserved Time Window</th>
+                    <th>Fee</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="amenitiesTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ================================================================
+             SECTION 11: DBMS & SUPABASE HUB
+             ================================================================ -->
+        <section class="view-section" id="view-dbms-hub">
+          <div class="section-header-bar">
+            <div class="section-headline">
+              <h2>DBMS & Supabase Engineering Hub</h2>
+              <p>High-fidelity implementation of Payment Triggers, Defaulters Dashboard View, and Stored Procedures</p>
+            </div>
+            <div class="section-actions">
+              <button class="btn btn-glass" onclick="App.openSupabaseSettingsModal()">
+                <span data-icon="sliders" data-size="16"></span>
+                <span>Configure Supabase</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- FEATURE 3: DEFAULTERS DASHBOARD VIEW -->
+          <div class="glass-card" style="margin-bottom:28px;">
+            <div class="glass-card-header">
+              <div class="card-title-group">
+                <h3>Defaulters Dashboard View (Defaulters_Dashboard_View)</h3>
+                <p>Combines residents, flats, and maintenance bills to show overdue balances with configurable threshold
+                </p>
+              </div>
+            </div>
+
+            <div class="defaulters-filter-bar">
+              <div class="threshold-slider-group">
+                <label style="font-size:0.82rem; font-weight:500; letter-spacing:0.02em; color:var(--text-secondary);">
+                  Minimum Overdue Threshold:
+                </label>
+                <input type="range" id="defaulterThresholdRange" min="1000" max="20000" step="500" value="5000"
+                  oninput="App.updateDefaultersThreshold(this.value)">
+                <strong id="defaulterThresholdDisplay"
+                  style="color:#E11D48; min-width:75px; font-family:var(--font-data); font-weight:700; font-feature-settings:'tnum' 1;">₹5,000</strong>
+              </div>
+              <div style="font-size:0.75rem; color:var(--text-muted);">
+                SQL: <code>SELECT * FROM defaulters_dashboard_view WHERE total_overdue_balance >= [threshold]</code>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="aurora-table">
+                <thead>
+                  <tr>
+                    <th>Flat No</th>
+                    <th>Resident Name & Contact</th>
+                    <th>Tower / Block</th>
+                    <th>Total Overdue Balance</th>
+                    <th>Unpaid Bills</th>
+                    <th>Defaulter Severity</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="defaultersTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- FEATURE 1 & 2: AUDIT TRANSACTIONS (TRIGGER & STORED PROCEDURE AUDITS) -->
+          <div class="glass-card" style="margin-bottom:28px;">
+            <div class="glass-card-header">
+              <div class="card-title-group">
+                <h3>Audit Transactions (Audit_Transactions Log)</h3>
+                <p>Real-time audit log produced by trigger <code>trg_after_payment_insert</code> and procedure
+                  <code>generate_monthly_maintenance_bills</code>
+                </p>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="aurora-table">
+                <thead>
+                  <tr>
+                    <th>Txn ID</th>
+                    <th>Event Type</th>
+                    <th>Trigger / Procedure Source</th>
+                    <th>JSON Payload (Audit Details)</th>
+                    <th>Recorded Timestamp</th>
+                  </tr>
+                </thead>
+                <tbody id="auditTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- SUPABASE ARCHITECTURE & RLS EXPLANATION -->
+          <div class="glass-card">
+            <div class="glass-card-header">
+              <div class="card-title-group">
+                <h3>Supabase Production Schema & Row Level Security</h3>
+                <p>Clean DDL, triggers, and explicit role policies protecting resident privacy</p>
+              </div>
+            </div>
+
+            <div
+              style="background:rgba(15,23,42,0.03); border:1px solid #E2E8F0; border-radius:var(--radius-md); padding:18px; margin-bottom:18px; font-size:0.85rem;">
+              <h4
+                style="font-size:0.92rem; font-weight:600; letter-spacing:-0.01em; color:var(--text-primary); margin-bottom:8px;">
+                Row Level Security (RLS) Implementation Highlights:
+              </h4>
+              <ul style="padding-left:20px; color:var(--text-secondary); line-height:1.7;">
+                <li><strong>Residents Policy:</strong> Residents can strictly query their own flat, vehicle permits,
+                  bills, payments and lodged complaints using <code>auth.uid() = auth_user_id</code>.</li>
+                <li><strong>Security Guard Policy:</strong> Guards have restricted access to visitor logs and vehicle
+                  permits, preventing exposure of financial balances.</li>
+                <li><strong>Staff Policy:</strong> Maintenance technicians can view assigned tickets and update
+                  resolution notes.</li>
+                <li><strong>Trigger Integrity:</strong> Payments cannot mark bills as paid unless the full balance is
+                  verified by <code>trg_after_payment_insert</code>.</li>
+              </ul>
+            </div>
+
+            <div style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
+              <a href="https://supabase.com/dashboard/project/nihqzuhwutjsrkaiinto/sql/new" target="_blank"
+                rel="noopener noreferrer" class="btn btn-mint">
+                <span data-icon="sliders" data-size="16"></span>
+                <span>Open Supabase SQL Editor</span>
+              </a>
+              <span style="font-size:0.8rem; color:#475569;">
+                SQL schema scripts (<code>supabase/setup_complete.sql</code>, <code>schema.sql</code>, <code>seed.sql</code>) are kept private in the repository and are not exposed over HTTP.
+              </span>
+            </div>
+          </div>
+
+        </section>
+
+      </div>
+    </main>
+
+  </div>
+
+
+  <!-- ====================================================================
+       MOBILE BOTTOM NAVIGATION
+       ==================================================================== -->
+  <nav class="mobile-bottom-nav">
+    <div class="mobile-nav-item active" data-nav="overview">
+      <span data-icon="dashboard" data-size="20"></span>
+      <span>Overview</span>
+    </div>
+    <div class="mobile-nav-item" data-nav="billing">
+      <span data-icon="receipt" data-size="20"></span>
+      <span>Bills</span>
+    </div>
+    <div class="mobile-nav-item" data-nav="complaints">
+      <span data-icon="alertCircle" data-size="20"></span>
+      <span>Tickets</span>
+    </div>
+    <div class="mobile-nav-item" data-nav="visitors">
+      <span data-icon="userCheck" data-size="20"></span>
+      <span>Visitors</span>
+    </div>
+    <div class="mobile-nav-item" data-nav="dbms-hub">
+      <span data-icon="database" data-size="20"></span>
+      <span>DBMS</span>
+    </div>
+  </nav>
+
+
+  <!-- ====================================================================
+       MODALS
+       ==================================================================== -->
+
+  <!-- 1. RECORD PAYMENT MODAL (Supports Full & Partial Payments) -->
+  <div class="modal-overlay" id="recordPaymentModal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <h3>Record Maintenance Payment</h3>
+          <p>Triggers automatic bill status updates, arrears adjustment & audit logging</p>
+        </div>
+        <button class="modal-close-btn" aria-label="Close modal">
+          <span data-icon="x" data-size="18"></span>
+        </button>
+      </div>
+      <form onsubmit="App.handleRecordPaymentSubmit(event)">
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label">Select Maintenance Bill to Settle</label>
+            <select class="form-select" id="payBillSelect" required></select>
+          </div>
+
+          <!-- Dynamic Partial Payment Breakdown Preview -->
+          <div id="payPreviewContainer"></div>
+
+          <div class="form-group">
+            <label class="form-label">Payment Amount (INR)</label>
+            <input type="number" class="form-input" id="payAmountInput" step="1" min="1" required
+              placeholder="Enter amount to pay">
+            <div class="preset-chips-group">
+              <button type="button" class="chip-btn" data-pay-preset="full">Pay Full Balance</button>
+              <button type="button" class="chip-btn" data-pay-preset="half">Pay 50% (Partial)</button>
+              <button type="button" class="chip-btn" data-pay-preset="round">₹5,000 Installment</button>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Payment Method</label>
+              <select class="form-select" id="payMethodSelect">
+                <option value="UPI">UPI (GPay / PhonePe / Paytm)</option>
+                <option value="NET_BANKING">Net Banking (NEFT / RTGS)</option>
+                <option value="CARD">Credit / Debit Card</option>
+                <option value="CHEQUE">Cheque</option>
+                <option value="CASH">Cash Deposit</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Transaction Reference / UTR</label>
+              <input type="text" class="form-input" id="payRefInput" placeholder="e.g. UPI/6321908210">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Notes (Optional)</label>
+            <input type="text" class="form-input" id="payNotesInput" placeholder="e.g. November maintenance settlement">
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-glass" data-modal-close>Cancel</button>
+          <button type="submit" class="btn btn-primary">Confirm & Process Payment</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- 2. VIEW & PRINT OFFICIAL RECEIPT MODAL -->
+  <div class="modal-overlay" id="receiptModal">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <h3>Payment Receipt Voucher</h3>
+          <p>Official society voucher with verification seal</p>
+        </div>
+        <button class="modal-close-btn" aria-label="Close modal">
+          <span data-icon="x" data-size="18"></span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div id="receiptPrintContent"></div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-glass" data-modal-close>Close</button>
+        <button type="button" class="btn btn-primary" onclick="App.printCurrentReceipt()">
+          <span data-icon="printer" data-size="16"></span>
+          <span>Print Receipt / Save PDF</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- 3. RUN MONTHLY BILLING STORED PROCEDURE MODAL -->
+  <div class="modal-overlay" id="generateBillsModal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <h3>Generate Monthly Maintenance Bills</h3>
+          <p>Executes stored procedure: <code>generate_monthly_maintenance_bills</code></p>
+        </div>
+        <button class="modal-close-btn" aria-label="Close modal">
+          <span data-icon="x" data-size="18"></span>
+        </button>
+      </div>
+      <form onsubmit="App.handleGenerateBillsSubmit(event)">
+        <div class="modal-body">
+          <div
+            style="background:rgba(238,242,255,0.7); border:1px solid #C7D2FE; border-radius:var(--radius-md); padding:14px; margin-bottom:18px; font-size:0.82rem; color:var(--text-secondary);">
+            <strong>Procedure Logic:</strong><br>
+            • Calculates base maintenance dynamically: <code>Flat Area (sq.ft) × Rate/sq.ft</code><br>
+            • Adds fixed utility & sinking fund charges (₹1,200)<br>
+            • Automatically carries forward unpaid arrears from previous billing cycles<br>
+            • Safe idempotency prevents double billing for the same month
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Billing Month</label>
+            <input type="month" class="form-input" id="genBillingMonth" value="2026-12" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Rate Per Sq.Ft (INR)</label>
+              <input type="number" class="form-input" id="genRatePerSqft" step="0.25" value="3.50" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Utility & Sinking Charge (INR)</label>
+              <input type="number" class="form-input" id="genUtilityCharge" step="50" value="1200" required>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-glass" data-modal-close>Cancel</button>
+          <button type="submit" class="btn btn-sky">Execute Stored Procedure</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- 4. LODGE COMPLAINT MODAL -->
+  <div class="modal-overlay" id="lodgeComplaintModal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <h3>Lodge Service Request / Complaint</h3>
+          <p>Submit ticket to facility management and maintenance staff</p>
+        </div>
+        <button class="modal-close-btn" aria-label="Close modal">
+          <span data-icon="x" data-size="18"></span>
+        </button>
+      </div>
+      <form onsubmit="App.handleLodgeComplaintSubmit(event)">
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label">Select Flat</label>
+            <select class="form-select" id="complaintFlatSelect" required></select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Category</label>
+              <select class="form-select" id="complaintCategorySelect">
+                <option value="Plumbing">Plumbing</option>
+                <option value="Electrical">Electrical</option>
+                <option value="Elevator">Elevator / Lift</option>
+                <option value="Carpentry">Carpentry / Civil</option>
+                <option value="Housekeeping">Housekeeping / Common Area</option>
+                <option value="Security">Security & Parking</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Priority</label>
+              <select class="form-select" id="complaintPrioritySelect">
+                <option value="LOW">Low</option>
+                <option value="MEDIUM" selected>Medium</option>
+                <option value="HIGH">High</option>
+                <option value="EMERGENCY">Emergency (Immediate)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Issue Headline</label>
+            <input type="text" class="form-input" id="complaintTitleInput" placeholder="Brief summary of the issue"
+              required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Detailed Description</label>
+            <textarea class="form-textarea" id="complaintDescInput" rows="3"
+              placeholder="Provide details to assist maintenance staff" required></textarea>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-glass" data-modal-close>Cancel</button>
+          <button type="submit" class="btn btn-primary">Lodge Ticket</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- 5. UPDATE COMPLAINT / ASSIGN STAFF MODAL -->
+  <div class="modal-overlay" id="updateComplaintModal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <h3>Manage Ticket <span id="editComplaintTicket" style="font-family:monospace; color:#4F46E5;"></span></h3>
+          <p id="editComplaintTitle" style="white-space:nowrap; overflow:hidden; text-overflow:ellipsis;"></p>
+        </div>
+        <button class="modal-close-btn" aria-label="Close modal">
+          <span data-icon="x" data-size="18"></span>
+        </button>
+      </div>
+      <form onsubmit="App.handleUpdateComplaintSubmit(event)">
+        <input type="hidden" id="editComplaintId">
+        <div class="modal-body">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Ticket Status</label>
+              <select class="form-select" id="editComplaintStatus">
+                <option value="OPEN">Open</option>
+                <option value="IN_PROGRESS">In Progress</option>
+                <option value="RESOLVED">Resolved</option>
+                <option value="CLOSED">Closed</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Assign Technician</label>
+              <select class="form-select" id="editComplaintStaff"></select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Technician Resolution / Action Notes</label>
+            <textarea class="form-textarea" id="editComplaintNotes" rows="3"
+              placeholder="Add inspection observations, parts replaced, or completion notes..."></textarea>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-glass" data-modal-close>Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Ticket Update</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- 6. CHECK-IN VISITOR MODAL -->
+  <div class="modal-overlay" id="logVisitorModal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <h3>Security Gate Check-in</h3>
+          <p>Issue temporary visitor gate pass</p>
+        </div>
+        <button class="modal-close-btn" aria-label="Close modal">
+          <span data-icon="x" data-size="18"></span>
+        </button>
+      </div>
+      <form onsubmit="App.handleLogVisitorSubmit(event)">
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label">Visiting Flat</label>
+            <select class="form-select" id="visitorFlatSelect" required></select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Visitor Full Name</label>
+              <input type="text" class="form-input" id="visitorNameInput" placeholder="e.g. Ramesh Chandra" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Phone Number</label>
+              <input type="text" class="form-input" id="visitorPhoneInput" placeholder="+91 98..." required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Purpose of Visit</label>
+              <select class="form-select" id="visitorPurposeSelect">
+                <option value="Guest">Guest / Relative</option>
+                <option value="Food Delivery">Food Delivery (Swiggy / Zomato)</option>
+                <option value="Parcel Delivery">Parcel Delivery (Amazon / Flipkart)</option>
+                <option value="Cab">Cab Pick/Drop (Uber / Ola)</option>
+                <option value="Home Service">Home Service Technician</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Vehicle Registration (If Any)</label>
+              <input type="text" class="form-input" id="visitorVehicleInput" placeholder="e.g. MH-12-AB-1234">
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-glass" data-modal-close>Cancel</button>
+          <button type="submit" class="btn btn-primary">Approve & Issue Pass</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- 7. BOOK AMENITY MODAL -->
+  <div class="modal-overlay" id="bookAmenityModal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <h3>Reserve Community Facility</h3>
+          <p>Select date and time slot with collision checking</p>
+        </div>
+        <button class="modal-close-btn" aria-label="Close modal">
+          <span data-icon="x" data-size="18"></span>
+        </button>
+      </div>
+      <form onsubmit="App.handleBookAmenitySubmit(event)">
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label">Facility / Amenity</label>
+            <select class="form-select" id="bookingAmenitySelect" required></select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Booking Flat & Resident</label>
+            <select class="form-select" id="bookingFlatSelect" required></select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Date</label>
+              <input type="date" class="form-input" id="bookingDateInput" value="2026-11-25" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Estimated Guests</label>
+              <input type="number" class="form-input" id="bookingGuestsInput" min="1" max="150" value="4" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Start Time</label>
+              <input type="time" class="form-input" id="bookingStartInput" value="18:00" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">End Time</label>
+              <input type="time" class="form-input" id="bookingEndInput" value="20:00" required>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-glass" data-modal-close>Cancel</button>
+          <button type="submit" class="btn btn-primary">Confirm Reservation</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- 8. ADD RESIDENT MODAL -->
+  <div class="modal-overlay" id="addResidentModal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <h3>Add New Resident Profile</h3>
+          <p>Register resident and associate with flat</p>
+        </div>
+        <button class="modal-close-btn" aria-label="Close modal">
+          <span data-icon="x" data-size="18"></span>
+        </button>
+      </div>
+      <form onsubmit="App.handleAddResidentSubmit(event)">
+        <div class="modal-body">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Full Name</label>
+              <input type="text" class="form-input" id="resNameInput" placeholder="e.g. Shalini Deshpande" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Tenure Status</label>
+              <select class="form-select" id="resTypeSelect">
+                <option value="OWNER">Owner</option>
+                <option value="TENANT">Tenant</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Assigned Flat</label>
+            <select class="form-select" id="resFlatSelect" required></select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Phone Number</label>
+              <input type="text" class="form-input" id="resPhoneInput" placeholder="+91 98..." required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address</label>
+              <input type="email" class="form-input" id="resEmailInput" placeholder="name@domain.com" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Emergency Contact Phone</label>
+            <input type="text" class="form-input" id="resEmergInput" placeholder="+91 ...">
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-glass" data-modal-close>Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Resident</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- 9. ADD VEHICLE MODAL -->
+  <div class="modal-overlay" id="addVehicleModal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <h3>Register Vehicle & Parking Slot</h3>
+          <p>Issue parking slot and RFID authorization tag</p>
+        </div>
+        <button class="modal-close-btn" aria-label="Close modal">
+          <span data-icon="x" data-size="18"></span>
+        </button>
+      </div>
+      <form onsubmit="App.handleAddVehicleSubmit(event)">
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label">Resident</label>
+            <select class="form-select" id="vehResidentSelect" required></select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Registration Number</label>
+              <input type="text" class="form-input" id="vehRegInput" placeholder="e.g. MH-12-PQ-9988" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Vehicle Type</label>
+              <select class="form-select" id="vehTypeSelect">
+                <option value="4-Wheeler Car">4-Wheeler Car</option>
+                <option value="EV Car">Electric Car (EV)</option>
+                <option value="2-Wheeler Bike">2-Wheeler Bike / Scooter</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Make & Model</label>
+              <input type="text" class="form-input" id="vehModelInput" placeholder="e.g. Kia Seltos" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Assigned Parking Bay</label>
+              <input type="text" class="form-input" id="vehSlotInput" placeholder="e.g. B1-P30" required>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-glass" data-modal-close>Cancel</button>
+          <button type="submit" class="btn btn-primary">Register Vehicle</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- 10. ASSIGN SHIFT MODAL -->
+  <div class="modal-overlay" id="assignShiftModal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <h3>Adjust Shift Schedule</h3>
+          <p id="shiftStaffName" style="font-weight:600; color:var(--text-primary);"></p>
+        </div>
+        <button class="modal-close-btn" aria-label="Close modal">
+          <span data-icon="x" data-size="18"></span>
+        </button>
+      </div>
+      <form onsubmit="App.handleAssignShiftSubmit(event)">
+        <input type="hidden" id="shiftStaffId">
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label">Shift Designation</label>
+            <select class="form-select" id="shiftNameSelect">
+              <option value="MORNING">Morning Shift (06:00 - 14:00)</option>
+              <option value="EVENING">Evening Shift (14:00 - 22:00)</option>
+              <option value="NIGHT">Night Shift (22:00 - 06:00)</option>
+              <option value="GENERAL">General Shift (09:00 - 18:00)</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Custom Start Time</label>
+              <input type="time" class="form-input" id="shiftStartTime" value="06:00" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Custom End Time</label>
+              <input type="time" class="form-input" id="shiftEndTime" value="14:00" required>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-glass" data-modal-close>Cancel</button>
+          <button type="submit" class="btn btn-primary">Update Shift</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- 11. SUPABASE CONNECTION SETTINGS MODAL -->
+  <div class="modal-overlay" id="supabaseSettingsModal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <h3>Supabase Backend Configuration</h3>
+          <p>Connected Project: <strong>nihqzuhwutjsrkaiinto</strong></p>
+        </div>
+        <button class="modal-close-btn" aria-label="Close modal">
+          <span data-icon="x" data-size="18"></span>
+        </button>
+      </div>
+      <form onsubmit="App.handleSaveSupabaseConfig(event)">
+        <div class="modal-body">
+          <div
+            style="background:rgba(238, 242, 255, 0.85); border:1px solid #C7D2FE; border-radius:var(--radius-md); padding:14px; margin-bottom:18px; font-size:0.8rem; color:#3730A3;">
+            <strong>🚀 One-Click Database Setup:</strong><br>
+            To fill all tables, stored procedures, triggers, and seed records into your Supabase project:
+            <ol style="margin-left:18px; margin-top:6px; line-height:1.6;">
+              <li>Open your project's <a href="https://supabase.com/dashboard/project/nihqzuhwutjsrkaiinto/sql/new"
+                  target="_blank" rel="noopener noreferrer"
+                  style="color:#4F46E5; font-weight:600; text-decoration:underline;">Supabase SQL Editor</a></li>
+              <li>Paste the contents of local repository file <code>supabase/setup_complete.sql</code></li>
+              <li>Click <strong>Run</strong> (takes ~5 seconds)</li>
+            </ol>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Supabase Project URL</label>
+            <input type="url" class="form-input" id="supabaseUrlInput" placeholder="https://your-project-id.supabase.co"
+              required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Supabase Public Publishable Key (Safe for browser)</label>
+            <input type="text" class="form-input" id="supabaseAnonKeyInput" placeholder="sb_publishable_... or anon key"
+              required>
+          </div>
+
+          <div id="supabaseConnectionStatusBox"
+            style="display:none; padding:12px; border-radius:var(--radius-md); margin-top:14px; font-size:0.82rem;">
+          </div>
+        </div>
+        <div class="modal-footer" style="flex-wrap:wrap; justify-content:space-between;">
+          <div style="display:flex; gap:8px;">
+            <button type="button" class="btn btn-sm btn-glass" onclick="App.testSupabaseConnection()">Test
+              Connection</button>
+            <button type="button" class="btn btn-sm btn-glass" onclick="App.handleClearSupabaseConfig()">Revert
+              Demo</button>
+          </div>
+          <div style="display:flex; gap:8px;">
+            <a href="https://supabase.com/dashboard/project/nihqzuhwutjsrkaiinto/sql/new" target="_blank"
+              rel="noopener noreferrer" class="btn btn-sm btn-mint">Open SQL Editor</a>
+            <button type="submit" class="btn btn-sm btn-primary">Save & Connect</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- Toast Notifications Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Supabase Official JS SDK via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <!-- JavaScript Modules -->
+  <script src="js/icons.js?v=20261229d"></script>
+  <script src="js/state.js?v=20261229d"></script>
+  <script src="js/dbms-engine.js?v=20261229d"></script>
+  <script src="js/supabase-client.js?v=20261229d"></script>
+  <script src="js/charts.js?v=20261229d"></script>
+  <script src="js/app.js?v=20261229d"></script>
+</body>
+
+</html>
